@@ -1,0 +1,10 @@
+numpy>=2.0.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+shap>=0.45.0
+fastapi>=0.110.0
+uvicorn>=0.30.0
+pytest>=8.0.0
+matplotlib>=3.8.0
+pydantic>=2.7.0

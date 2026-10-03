@@ -1,0 +1,14 @@
+{
+  "health_index_r2": 0.982,
+  "health_index_accuracy": 98.05,
+  "rul_r2": 0.8116,
+  "rul_rmse": 17.88,
+  "rul_mae": 12.75,
+  "rul_accuracy": 89.8,
+  "state_classification_accuracy": 98.4,
+  "overall_system_accuracy": 98.1,
+  "total_training_samples": 16504,
+  "total_test_samples": 4127,
+  "num_features_raw": 26,
+  "num_features_engineered": 6
+}
